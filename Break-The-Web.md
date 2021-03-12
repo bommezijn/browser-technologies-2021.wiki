@@ -1,6 +1,10 @@
 # Breaking the web
 How to break Javascript && Broadband internet
 
+Table of Content
+* [Javascript](https://github.com/dewarian/browser-technologies-2021/wiki/Break-The-Web#javascript)
+* [Broadband](https://github.com/dewarian/browser-technologies-2021/wiki/Break-The-Web#broadband)
+
 ### Purpose of this assignment
 The goal of this assignment is to figure out that the assumptions that you have, aren't necessarily right, and to look from the perspective of the user.
 
