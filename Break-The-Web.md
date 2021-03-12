@@ -11,9 +11,9 @@ The goal of this assignment is to figure out that the assumptions that you have,
 
 ### Problems where JavaScript can be the cause
 #### Why do people turn off JavaScript?
-"To browse a better, cleaner web without nuisances", "To get rid of the obnoxious, both visible and below the surface online ad behaviour". Those two quotes are from an article written by Klint Finley from Wired, he experienced the web for a week without javascript as an experiment how this would be. Of course he stated that there are some problems like Netflix or YouTube not running or forget using Google Docs without internet. Thus somewhat usable but not completely, but in some cases better than normal. He enjoyed a web that allowed his laptop to last longer, browse faster and experience the web without distractions.
+"To browse a better, cleaner web without nuisances", "To get rid of the obnoxious, both visible and below the surface online ad behaviour". Those two quotes are from an article written by Klint Finley from Wired, he experienced the web for a week without javascript as an experiment on how this would be. Of course, he stated that there are some problems like Netflix or YouTube not running or forget using Google Docs without the internet. Thus somewhat usable but not completely, but in some cases better than normal. He enjoyed a web that allowed his laptop to last longer, browse faster and experience the web without distractions.
 
-In the article he mentions Crowd Supply, which is a company that stands behind the idea of Free JavaScript which is about using the web without the majority of proprietary JavaScript and now they sell laptops with it, their website on which you can purchase without any javascript.
+In the article, he mentions Crowd Supply, which is a company that stands behind the idea of Free JavaScript which is about using the web without the majority of proprietary JavaScript and now they sell laptops with it, their website on which you can purchase without any javascript.
 
 Another resource says it is because of the incorrect but obnoxiously persistent myth that it is a good security practice. and continues about what JS can or can't do, how it gets executed, and what another alternative is to mitigate risks.
 
@@ -76,25 +76,29 @@ To fully load all artifacts, images, text, videos, and embeds it took a whopping
 
 <img src="https://user-images.githubusercontent.com/13199349/110936361-10988800-8331-11eb-8611-dc873fa73f10.png" width="600">
 
-First draw of the website:
+The first draw of the website:
 
 ![image](https://user-images.githubusercontent.com/13199349/110936651-84d32b80-8331-11eb-9083-6d3e317c35f0.png)
 
-Draw of the website after 18.16 seconds:
+The draw of the website after 18.16 seconds:
 
 ![image](https://user-images.githubusercontent.com/13199349/110936749-a92f0800-8331-11eb-9fbf-c1a6d2d9ff26.png)
 
 What has changed? The text got some space, the share functionality got added, and the title changed.
 
-To understand the severity, try your website at [whatdoesmysitecost](https://www.whatdoesmysitecost.com) and see how much it cost to load your webpage. The nomadcapitalist webpage that I mentioned earlier costs 2.17MB on someone's postpaid dataplan. In Canada that can cost 27 cents.
+To understand the severity, try your website at [whatdoesmysitecost](https://www.whatdoesmysitecost.com) and see how much it cost to load your webpage. The nomad capitalist webpage that I mentioned earlier costs 2.17MB on someone's postpaid data plan. In Canada that can cost 27 cents.
+
 <img src="https://user-images.githubusercontent.com/13199349/110934537-6881bf80-832e-11eb-94e7-30bd316e3af4.png" width="400">
 
 Whatdoesmysitecost also runs a performance test over the website you put into it, the results from that are as follows.
+
 <img src="https://user-images.githubusercontent.com/13199349/110934775-c57d7580-832e-11eb-9bba-a2ad7032c6eb.png" width="400">
 
 
 
-#### How does this problem occur?
-#### What common causes are there?
-
+#### Sources
+https://nomadcapitalist.com/2013/12/01/top-5-countries-fastest-internet-speeds-world/
+https://whatdoesmysitecost.com/test/210312_AiRN_b422613c62939ec954b227d97bc50764#usdCost
+https://www.webpagetest.org/result/210312_AiRN_b422613c62939ec954b227d97bc50764/
+https://developpaper.com/question/what-does-finish-time-represent-in-the-network-column-of-chrome-devtools/
 
