@@ -28,17 +28,17 @@ Another resource says it is because of the incorrect but obnoxiously persistent 
 
 
 ### nu.nl
-<img src="https://user-images.githubusercontent.com/13199349/110806847-be009280-8282-11eb-8fab-78e1978aa2e0.png" width="500">
+<img src="https://user-images.githubusercontent.com/13199349/110806847-be009280-8282-11eb-8fab-78e1978aa2e0.png" width="600">
 
 With Javascript enabled and requesting a fresh copy of it, you get greeted with a modal, translate pop-up and the entire site is loaded in under 9 seconds according to the network tab. Of the 150 requests, 63 are from javascript. 1.7MB out of 2.3MB and 5.5MB of the 7.7MB on resources.
 
 It creates four cookies which also get stored in the local- and session storage.
 
-<img src="https://user-images.githubusercontent.com/13199349/110807988-e0df7680-8283-11eb-8877-6035f61ba696.png" width="500">
+<img src="https://user-images.githubusercontent.com/13199349/110807988-e0df7680-8283-11eb-8877-6035f61ba696.png" width="600">
 
 After testing some features on the website, the search opens on hover until the user clicks, but after typing, it doesn't give suggestions. Dark mode turns on and off on the snap. Widgets update every couple of seconds. After refreshing the website it shows advertisements all around the website.
 
-<img src="https://user-images.githubusercontent.com/13199349/110928276-feb1e780-8326-11eb-8bf1-8682079fb73a.png" width="500">
+<img src="https://user-images.githubusercontent.com/13199349/110928276-feb1e780-8326-11eb-8bf1-8682079fb73a.png" width="600">
 
 #### What if we turn off javascript?
 After turning off javascript the site loaded in 1.66 seconds, only made 44 requests of 3 are javascript, no data transferred nor resources. The network tab sends 3 errors, jquery, an obscure js file, and a CDN with an API key.
@@ -93,11 +93,11 @@ What has changed? The text got some space, the share functionality got added, an
 
 To understand the severity, try your website at [whatdoesmysitecost](https://www.whatdoesmysitecost.com) and see how much it cost to load your webpage. The nomad capitalist webpage that I mentioned earlier costs 2.17MB on someone's postpaid data plan. In Canada that can cost 27 cents.
 
-<img src="https://user-images.githubusercontent.com/13199349/110934537-6881bf80-832e-11eb-94e7-30bd316e3af4.png" width="400">
+<img src="https://user-images.githubusercontent.com/13199349/110934537-6881bf80-832e-11eb-94e7-30bd316e3af4.png" width="600">
 
 Whatdoesmysitecost also runs a performance test over the website you put into it, the results from that are as follows.
 
-<img src="https://user-images.githubusercontent.com/13199349/110934775-c57d7580-832e-11eb-9bba-a2ad7032c6eb.png" width="400">
+<img src="https://user-images.githubusercontent.com/13199349/110934775-c57d7580-832e-11eb-9bba-a2ad7032c6eb.png" width="600">
 
 
 
