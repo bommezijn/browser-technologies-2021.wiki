@@ -37,6 +37,7 @@ It creates four cookies which also get stored in the local- and session storage.
 <img src="https://user-images.githubusercontent.com/13199349/110807988-e0df7680-8283-11eb-8877-6035f61ba696.png" width="400">
 
 After testing some features on the website, the search opens on hover until the user clicks, but after typing, it doesn't give suggestions. Dark mode turns on and off on the snap. Widgets update every couple of seconds. After refreshing the website it shows advertisements all around the website.
+
 <img src="https://user-images.githubusercontent.com/13199349/110928276-feb1e780-8326-11eb-8bf1-8682079fb73a.png" width="400">
 
 #### What if we turn off javascript?
